@@ -271,11 +271,11 @@ export default function CategoriesList() {
               onChange={(e) => setFilter(e.target.value)}
               className={inputStyle}
             >
-              <option value="">تمام کتگوری‌ها</option>
-              <option value="with-description">
+              <option value="" className="bg-[#032B2D]">تمام کتگوری‌ها</option>
+              <option value="with-description" className="bg-[#032B2D]">
                 دارای توضیحات
               </option>
-              <option value="without-description">
+              <option value="without-description" className="bg-[#032B2D]">
                 بدون توضیحات
               </option>
             </select>
@@ -301,9 +301,9 @@ export default function CategoriesList() {
               onChange={(e) => setSort(e.target.value)}
               className={inputStyle}
             >
-              <option value="">ترتیب پیش‌فرض</option>
-              <option value="name">نام کتگوری</option>
-              <option value="id">شناسه کتگوری</option>
+              <option value="" className="bg-[#032B2D]">ترتیب پیش‌فرض</option>
+              <option value="name" className="bg-[#032B2D]">نام کتگوری</option>
+              <option value="id" className="bg-[#032B2D]">شناسه کتگوری</option>
             </select>
 
           </div>

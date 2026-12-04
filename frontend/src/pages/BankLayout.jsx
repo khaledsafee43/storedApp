@@ -1,9 +1,13 @@
+import { Outlet } from "react-router-dom";
+import PageHeader from "../components/bankComponents/PageHeader";
+
 export default function BankLayout() {
   return (
-    <div className="flex h-screen w-full flex-col">
-        <div className="flex h-full w-full flex-1 overflow-hidden">
-            <h1>بانک</h1>
-        </div>
-    </div>
+    <section className="min-w-0 flex-1 p-4 pt-20 md:p-6">
+      <PageHeader />
+      <div>
+        <Outlet />
+      </div>
+    </section>
   );
 }

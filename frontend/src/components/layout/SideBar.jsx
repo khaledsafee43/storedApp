@@ -61,7 +61,7 @@ export default function SideBar() {
       <button
         type="button"
         onClick={() => setIsOpen(!isOpen)}
-        className="fixed right-4 top-4 z-[60] rounded-lg border border-teal-400/30 bg-[#063638] p-2 text-xl text-teal-300 shadow-lg md:hidden"
+        className={`${isOpen ? "fixed right-4 top-4 z-[60] rounded-lg border border-teal-400/30 bg-[#063638] p-2 text-xl text-teal-300 shadow-lg md:hidden" : "fixed right-2 top-32 mt-1 z-[60] rounded-lg border border-teal-400/30 bg-[#063638] p-2 text-xl text-teal-300 shadow-lg md:hidden"}`}
         aria-label={isOpen ? "بستن منو" : "باز کردن منو"}
         aria-expanded={isOpen}
       >

@@ -14,6 +14,17 @@ import AddWarhouses from "./components/warehouseComponents/AddWarhouses";
 import WarehouseTransfersList from "./components/warehouseComponents/WarhouseTransferList";
 import AddTransfer from "./components/warehouseComponents/AddTransfer";
 import Warehouses from "./components/warehouseComponents/Warhouses";
+import AddBank from "./components/bankComponents/AddBank";
+import AddBankCategory from "./components/bankComponents/addBankCategory";
+import AddCurrency from "./components/bankComponents/AddCurrency";
+import AddExchangeRate from "./components/bankComponents/AddExchangeRate";
+import BankTransfer from "./components/bankComponents/BankTransfer";
+import Transactions from "./components/bankComponents/Transactions";
+import BankAccounts from "./components/bankComponents/BankAccounts";
+import BankList from "./components/bankComponents/BankList";
+import BankCategories from "./components/bankComponents/BankCategories";
+import CurrenciesList from "./components/bankComponents/CurrenciesList";
+import ExchangeRatesList from "./components/bankComponents/ExchangeRatesList";
 
 
 function App() {
@@ -33,12 +44,24 @@ function App() {
                 <Route path="add-category" element={<AddCategory />} />
                 <Route path="categories" element={<CategoriesList />} />
               </Route>
-              <Route path="/MedicineBank" element={<BankLayout />} />
               <Route path="/MedicineWarehouse" element={<WareHouseLayout />} >
               <Route index element={<AddWarhouses />} />
               <Route path="addTransfer" element={<AddTransfer />} />
               <Route path="warhouses" element={<Warehouses/>}/>
               <Route path="WarehouseTransfersList" element={<WarehouseTransfersList />} />
+              </Route>
+              <Route path="/MedicineBank" element={<BankLayout />} >
+                <Route index element={<AddBank/>}/>
+                <Route path="addBankCategory" element={<AddBankCategory/>}/>
+                <Route path="addCurrency" element={<AddCurrency/>}/>
+                <Route path="exchangeRate" element={<AddExchangeRate/>}/>
+                <Route path="bankTransfer" element={<BankTransfer/>}/>
+                <Route path="transactions" element={<Transactions/>}/>
+                <Route path="bankAccounts" element={<BankAccounts/>}/>
+                <Route path="bankList" element={<BankList/>}/>
+                <Route path="bankCategories" element={<BankCategories/>}/>
+                <Route path="currenciesList" element={<CurrenciesList/>}/>
+                <Route path="exchangeRatesList" element={<ExchangeRatesList/>}/>
               </Route>
             </Routes>
           </main>
