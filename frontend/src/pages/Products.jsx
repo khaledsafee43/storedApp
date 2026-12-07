@@ -1,4 +1,3 @@
-import AddProduct from "../components/ProductComponents/AddProduct";
 import PageHeader from "../components/ProductComponents/PageHeader";
 import { Outlet } from "react-router-dom";
 

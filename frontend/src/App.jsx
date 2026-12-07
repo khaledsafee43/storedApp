@@ -25,6 +25,9 @@ import BankList from "./components/bankComponents/BankList";
 import BankCategories from "./components/bankComponents/BankCategories";
 import CurrenciesList from "./components/bankComponents/CurrenciesList";
 import ExchangeRatesList from "./components/bankComponents/ExchangeRatesList";
+import EmployeementLayout from "./pages/EmployeementLayout";
+import AddEmployee from "./components/employeementComponents/AddEmployee";
+import Employees from "./components/employeementComponents/Employees";
 
 
 function App() {
@@ -62,6 +65,10 @@ function App() {
                 <Route path="bankCategories" element={<BankCategories/>}/>
                 <Route path="currenciesList" element={<CurrenciesList/>}/>
                 <Route path="exchangeRatesList" element={<ExchangeRatesList/>}/>
+              </Route>
+              <Route path="/Employeement" element={<EmployeementLayout />} >
+              <Route index element={<AddEmployee />} />
+              <Route path="EmployeeList" element={<Employees />} />
               </Route>
             </Routes>
           </main>
